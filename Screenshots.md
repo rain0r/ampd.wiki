@@ -1,5 +1,3 @@
-# Screenshots
-
 ## Queue
 ![Screenshot: ](.github/screens/queue.png)
 
